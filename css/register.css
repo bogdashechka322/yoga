@@ -1,0 +1,165 @@
+/* =============================================
+   css/register.css — страница "Регистрация"
+   ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FAF8F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.register-wrapper {
+    width: 100%;
+    max-width: 480px;
+}
+
+.register-box {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 40px 32px 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.register-header .logo {
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.register-header .logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.register-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #2C3E2F;
+}
+
+.register-header p {
+    font-size: 15px;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* ===== СООБЩЕНИЯ ===== */
+#formMessage {
+    display: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+
+#formMessage.success {
+    display: block;
+    background: #DFF0D8;
+    color: #3A7D44;
+    border: 1px solid #C4E3C4;
+}
+
+#formMessage.error {
+    display: block;
+    background: #F5D6D6;
+    color: #B33A3A;
+    border: 1px solid #E8B8B8;
+}
+
+/* ===== ФОРМА ===== */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 15px;
+    border: 1px solid #DCDCDC;
+    border-radius: 10px;
+    background: #FAF8F5;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #AD7F5B;
+    outline: none;
+}
+
+.form-group .hint {
+    display: block;
+    font-size: 13px;
+    color: #999;
+    margin-top: 4px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    background: #AD7F5B;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 4px;
+}
+
+.btn-submit:hover {
+    background: #8C6545;
+}
+
+.register-footer {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 15px;
+    color: #777;
+}
+
+.register-footer a {
+    color: #AD7F5B;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 500px) {
+    .register-box {
+        padding: 28px 18px 24px;
+    }
+    .register-header h1 {
+        font-size: 28px;
+    }
+}

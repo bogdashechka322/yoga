@@ -1,0 +1,482 @@
+/* =============================================
+   css/contacts.css — страница "Контакты"
+   ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FAF8F5;
+    color: #1E1E1E;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1236px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== ШАПКА ===== */
+.header-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px 0;
+}
+
+.header {
+    width: 100%;
+    max-width: 1236px;
+    height: 77px;
+    background: #E3D0BB;
+    border-radius: 50px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    gap: 0;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-left a {
+    text-decoration: none;
+    color: #1E1E1E;
+    transition: color 0.2s;
+    padding: 4px 0;
+}
+
+.nav-left a:hover {
+    color: #AD7F5B;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    margin: 0 32px;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #1E1E1E;
+    transition: color 0.2s;
+    padding: 4px 0;
+}
+
+.nav-right a:hover,
+.nav-right a.active {
+    color: #AD7F5B;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+}
+
+.btn-login,
+.btn-profile {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 7px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.25s;
+    white-space: nowrap;
+}
+
+.btn-login {
+    background: rgba(255, 255, 255, 0.4);
+    color: #1E1E1E;
+    border: 1.5px solid #AD7F5B;
+    backdrop-filter: blur(4px);
+}
+
+.btn-login:hover {
+    background: #AD7F5B;
+    color: #fff;
+}
+
+.btn-profile {
+    background: #A1BE83;
+    color: #fff;
+    border: 1.5px solid #A1BE83;
+}
+
+.btn-profile:hover {
+    background: #8C6545;
+    border-color: #8C6545;
+}
+
+/* ===== СТРАНИЦА КОНТАКТОВ ===== */
+.contacts-page {
+    padding: 40px 0 60px;
+    background: #FAF8F5;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 600;
+    color: #AD7F5B;
+    margin-bottom: 8px;
+}
+
+/* ===== КОНТАКТЫ + ФОРМА ===== */
+.contacts-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Левая колонка — контакты */
+.contacts-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-box {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 20px 24px 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.contact-box-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.contact-box-header .contact-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.contact-box-header h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #2C3E2F;
+}
+
+.contact-box p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #444;
+    line-height: 1.5;
+    padding-left: 40px;
+}
+
+.contact-box .schedule-list {
+    list-style: none;
+    padding: 0;
+    padding-left: 40px;
+}
+
+.contact-box .schedule-list li {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.8;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    padding: 2px 0;
+}
+
+.contact-box .schedule-list li:last-child {
+    border-bottom: none;
+}
+
+.contact-box .schedule-list .day {
+    font-weight: 500;
+    color: #1E1E1E;
+}
+
+.contact-box .schedule-list .time {
+    color: #555;
+}
+
+/* Правая колонка — форма */
+.contacts-form {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 32px 28px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.contacts-form h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #2C3E2F;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contacts-form .form-group {
+    margin-bottom: 16px;
+}
+
+.contacts-form label {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.contacts-form input,
+.contacts-form select,
+.contacts-form textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    padding: 10px 14px;
+    border: 1px solid #DCDCDC;
+    border-radius: 10px;
+    background: #FAF8F5;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+
+.contacts-form input:focus,
+.contacts-form select:focus,
+.contacts-form textarea:focus {
+    border-color: #AD7F5B;
+    outline: none;
+}
+
+.contacts-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.btn-submit {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 40px;
+    background: #AD7F5B;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.btn-submit:hover {
+    background: #8C6545;
+}
+
+/* ===== ФУТЕР ===== */
+.footer {
+    background: #E3D0BB;
+    color: #1E1E1E;
+    padding: 40px 0 20px;
+    margin-top: 20px;
+}
+
+.footer-container {
+    max-width: 1236px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-logo {
+    flex: 0 0 auto;
+}
+
+.footer-logo-img {
+    height: 120px;
+    width: auto;
+    display: block;
+}
+
+.footer-col {
+    flex: 1 1 160px;
+}
+
+.footer-col h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #2C3E2F;
+    margin-bottom: 8px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #333333;
+}
+
+.footer-col ul li a {
+    color: #333333;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #AD7F5B;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 1024px) {
+    .contacts-wrapper {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-wrap: wrap;
+        height: auto;
+        min-height: 77px;
+        padding: 10px 16px;
+        gap: 8px 12px;
+        justify-content: center;
+    }
+    .nav-left,
+    .nav-right {
+        gap: 12px;
+        font-size: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo {
+        margin: 0 10px;
+    }
+    .logo-img {
+        height: 35px;
+    }
+    .auth-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .page-title {
+        font-size: 40px;
+    }
+    .contacts-wrapper {
+        max-width: 100%;
+    }
+    .contact-box {
+        padding: 16px 18px;
+    }
+    .contact-box p,
+    .contact-box .schedule-list {
+        padding-left: 0;
+    }
+    .contact-box .schedule-list li {
+        flex-direction: column;
+        line-height: 1.6;
+    }
+    .contacts-form {
+        padding: 24px 18px;
+    }
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-col {
+        width: 100%;
+    }
+    .footer-logo {
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 32px;
+    }
+    .nav-left a,
+    .nav-right a {
+        font-size: 14px;
+    }
+    .btn-login,
+    .btn-profile {
+        font-size: 13px;
+        padding: 5px 12px;
+    }
+    .container {
+        padding: 0 16px;
+    }
+    .logo-img {
+        height: 28px;
+    }
+    .logo {
+        margin: 0 8px;
+    }
+    .contacts-form h2 {
+        font-size: 28px;
+    }
+    .contact-box-header h3 {
+        font-size: 18px;
+    }
+    .contact-box-header .contact-icon {
+        width: 24px;
+        height: 24px;
+    }
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты — Студия йоги и пилатеса</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/contacts.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header-wrapper">
+        <div class="header">
+            <ul class="nav-left">
+                <li><a href="directions.html">Направления</a></li>
+                <li><a href="instructors.html">Преподаватели</a></li>
+                <li><a href="pricing.html">Цены</a></li>
+            </ul>
+
+            <a href="index.html" class="logo">
+                <img src="img/image 1 (2).png" alt="Логотип студии" class="logo-img" />
+            </a>
+
+            <ul class="nav-right">
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html" class="active">Контакты</a></li>
+            </ul>
+
+            <div class="auth-buttons">
+                <a href="login.html" class="btn-login">Авторизация</a>
+                <a href="profile.html" class="btn-profile">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+    <main class="contacts-page">
+        <div class="container">
+
+            <div class="page-header">
+                <h1 class="page-title">Наши контакты</h1>
+            </div>
+
+            <div class="contacts-wrapper">
+
+                <!-- ===== ЛЕВАЯ КОЛОНКА — КОНТАКТЫ ===== -->
+                <div class="contacts-info">
+
+                    <!-- Адрес -->
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <img src="img/icon-location.png" alt="Адрес" class="contact-icon" />
+                            <h3>Адрес</h3>
+                        </div>
+                        <p>ул. Маврикия, д.1 кв.23, Москва</p>
+                    </div>
+
+                    <!-- Телефон -->
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <img src="img/icon-phone.png" alt="Телефон" class="contact-icon" />
+                            <h3>Телефон</h3>
+                        </div>
+                        <p>+7 (999) 123-45-67</p>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <img src="img/icon-email.png" alt="Email" class="contact-icon" />
+                            <h3>Email</h3>
+                        </div>
+                        <p>info@yogastudio.ru</p>
+                    </div>
+
+                    <!-- Режим работы -->
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <img src="img/icon-clock.png" alt="Режим работы" class="contact-icon" />
+                            <h3>Режим работы</h3>
+                        </div>
+                        <p>Пн-Вс: 07:00 - 22:00</p>
+                    </div>
+
+                    <!-- Расписание работы -->
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <h3>Расписание работы</h3>
+                        </div>
+                        <ul class="schedule-list">
+                            <li><span class="day">Понедельник</span> <span class="time">07:00 - 22:00</span></li>
+                            <li><span class="day">Вторник</span> <span class="time">07:00 - 22:00</span></li>
+                            <li><span class="day">Среда</span> <span class="time">07:00 - 22:00</span></li>
+                            <li><span class="day">Четверг</span> <span class="time">07:00 - 22:00</span></li>
+                            <li><span class="day">Пятница</span> <span class="time">07:00 - 22:00</span></li>
+                            <li><span class="day">Суббота</span> <span class="time">08:00 - 20:00</span></li>
+                            <li><span class="day">Воскресенье</span> <span class="time">08:00 - 20:00</span></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- ===== ПРАВАЯ КОЛОНКА — ФОРМА ===== -->
+                <!-- ===== ФОРМА ОБРАТНОЙ СВЯЗИ ===== -->
+<div class="contacts-form">
+    <h3>Напишите нам</h3>
+    <form id="contactForm" action="api/send_message.php" method="POST">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" placeholder="Как вас зовут?" required />
+            </div>
+            <div class="form-group">
+                <label for="email">Ваш email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" />
+        </div>
+        <div class="form-group">
+            <label for="subject">Тема обращения</label>
+            <select id="subject" name="subject">
+                <option value="">Выберите тему</option>
+                <option value="Запись на занятие">Запись на занятие</option>
+                <option value="Абонемент">Абонемент</option>
+                <option value="Вопрос по расписанию">Вопрос по расписанию</option>
+                <option value="Сотрудничество">Сотрудничество</option>
+                <option value="Другое">Другое</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" placeholder="Расскажите, чем мы можем вам помочь..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Отправить сообщение</button>
+    </form>
+</div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/лого.png" alt="Логотип студии" class="footer-logo-img" />
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="instructors.html">Преподаватели</a></li>
+                    <li><a href="pricing.html">Цены</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>ул. Маврикия, д.1 кв.23</li>
+                    <li>+7 (999) 123-45-67</li>
+                    <li>info@yogastudio.ru</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/contacts.js"></script>
+</body>
+</html>

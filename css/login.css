@@ -1,0 +1,237 @@
+/* =============================================
+   css/login.css — страница "Вход в аккаунт"
+   ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FAF8F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-box {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 40px 32px 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-header .logo {
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.login-header .logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.login-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #2C3E2F;
+}
+
+.login-header p {
+    font-size: 15px;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* Сообщения */
+#formMessage {
+    display: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+
+#formMessage.success {
+    display: block;
+    background: #DFF0D8;
+    color: #3A7D44;
+    border: 1px solid #C4E3C4;
+}
+
+#formMessage.error {
+    display: block;
+    background: #F5D6D6;
+    color: #B33A3A;
+    border: 1px solid #E8B8B8;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 15px;
+    border: 1px solid #DCDCDC;
+    border-radius: 10px;
+    background: #FAF8F5;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #AD7F5B;
+    outline: none;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.remember-me {
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+}
+
+.remember-me input {
+    margin-right: 6px;
+    accent-color: #AD7F5B;
+}
+
+.forgot-password {
+    font-size: 14px;
+    color: #AD7F5B;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    background: #AD7F5B;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background: #8C6545;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 15px;
+    color: #777;
+}
+
+.login-footer a {
+    color: #AD7F5B;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+.social-login {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.social-divider {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 12px;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.25s;
+    border: 1px solid #DCDCDC;
+    background: #FAF8F5;
+    color: #333;
+}
+
+.social-btn:hover {
+    background: #F0EDEA;
+    border-color: #AD7F5B;
+}
+
+.social-btn.google:hover {
+    background: #f1f1f1;
+    border-color: #4285F4;
+    color: #4285F4;
+}
+
+.social-btn.vk:hover {
+    background: #f1f1f1;
+    border-color: #0077FF;
+    color: #0077FF;
+}
+
+@media (max-width: 500px) {
+    .login-box {
+        padding: 28px 18px 24px;
+    }
+    .login-header h1 {
+        font-size: 28px;
+    }
+    .social-buttons {
+        flex-direction: column;
+    }
+}

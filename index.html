@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главная — Студия йоги и пилатеса</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ===== ПЕРВЫЙ БЛОК (С ФОНОМ) ===== -->
+    <div class="first-block">
+
+        <!-- ===== ШАПКА ===== -->
+        <header class="header-wrapper">
+            <div class="header">
+                <ul class="nav-left">
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="instructors.html">Преподаватели</a></li>
+                    <li><a href="pricing.html">Цены</a></li>
+                </ul>
+
+                <a href="index.html" class="logo">
+                    <img src="img/image 1 (2).png" alt="Логотип студии" class="logo-img" />
+                </a>
+
+                <ul class="nav-right">
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn-login">Авторизация</a>
+                    <a href="profile.html" class="btn-profile">Личный кабинет</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Найдите гармонию<br />
+                    <span class="highlight">тела и души</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Присоединяйтесь к нашим классам йоги, пилатеса и стретчинга.<br>
+                    Профессиональные тренеры помогут вам достичь ваших целей.
+                </p>
+            </div>
+        </section>
+
+    </div>
+    <!-- ===== КОНЕЦ ПЕРВОГО БЛОКА ===== -->
+
+    <!-- ===== ОСТАЛЬНАЯ ЧАСТЬ ===== -->
+    <div class="container">
+
+<section class="schedule-section">
+    <div class="section-header">
+        <h2 class="section-title">Расписание занятий</h2>
+        <p class="section-subtitle">Выберите удобное время для практики. Все классы проводятся опытными инструкторами в комфортной атмосфере.</p>
+    </div> 
+    <div class="filters">
+    <button class="filter-btn active" data-day="Понедельник">Понедельник</button>
+    <button class="filter-btn" data-day="Вторник">Вторник</button>
+    <button class="filter-btn" data-day="Среда">Среда</button>
+    <button class="filter-btn" data-day="Четверг">Четверг</button>
+    <button class="filter-btn" data-day="Пятница">Пятница</button>
+    <button class="filter-btn" data-day="Суббота">Суббота</button>
+    <button class="filter-btn" data-day="Воскресенье">Воскресенье</button>
+</div>
+    <div class="schedule-grid" id="scheduleGrid"></div>
+</section>
+
+<!-- ===== ФУТЕР ===== -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Логотип слева -->
+        <div class="footer-logo">
+            <img src="img/лого.png" alt="Логотип студии" class="footer-logo-img" />
+        </div>
+
+        <div class="footer-col">
+            <h4>Навигация</h4>
+            <ul>
+                <li><a href="directions.html">Направления</a></li>
+                <li><a href="instructors.html">Преподаватели</a></li>
+                <li><a href="pricing.html">Цены</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Информация</h4>
+            <ul>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Контакты</h4>
+            <ul>
+                <li>ул. Маврикия, д.1 кв.23</li>
+                <li>+7 (999) 123-45-67</li>
+                <li>info@yogastudio.ru</li>
+            </ul>
+        </div>
+    </div>
+    
+</footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

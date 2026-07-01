@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Наши преподаватели — Студия йоги и пилатеса</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/instructors.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header-wrapper">
+        <div class="header">
+            <ul class="nav-left">
+                <li><a href="directions.html">Направления</a></li>
+                <li><a href="instructors.html" class="active">Преподаватели</a></li>
+                <li><a href="pricing.html">Цены</a></li>
+            </ul>
+
+            <a href="index.html" class="logo">
+                <img src="img/image 1 (2).png" alt="Логотип студии" class="logo-img" />
+            </a>
+
+            <ul class="nav-right">
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+
+            <div class="auth-buttons">
+                <a href="login.html" class="btn-login">Авторизация</a>
+                <a href="profile.html" class="btn-profile">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+    <main class="instructors-page">
+        <div class="container">
+
+            <div class="page-header">
+                <h1 class="page-title">Наши преподаватели</h1>
+                <p class="page-subtitle">Профессиональные инструкторы с многолетним опытом помогут вам достичь гармонии тела и души.</p>
+            </div>
+
+            <!-- Фильтр по специализации -->
+            <div class="instructors-filters">
+                <button class="filter-btn active" data-specialization="all">Все</button>
+                <button class="filter-btn" data-specialization="Йога">Йога</button>
+                <button class="filter-btn" data-specialization="Пилатес">Пилатес</button>
+                <button class="filter-btn" data-specialization="Стретчинг">Стретчинг</button>
+            </div>
+
+            <!-- Сетка карточек преподавателей -->
+            <div class="instructors-grid" id="instructorsGrid">
+                <!-- Карточки рендерятся через JS -->
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/лого.png" alt="Логотип студии" class="footer-logo-img" />
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="instructors.html">Преподаватели</a></li>
+                    <li><a href="pricing.html">Цены</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>ул. Маврикия, д.1 кв.23</li>
+                    <li>+7 (999) 123-45-67</li>
+                    <li>info@yogastudio.ru</li>
+                </ul>
+            </div>
+        </div>
+       
+    </footer>
+
+    <script src="js/instructors.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Отзывы — Студия йоги и пилатеса</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/reviews.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header-wrapper">
+        <div class="header">
+            <ul class="nav-left">
+                <li><a href="directions.html">Направления</a></li>
+                <li><a href="instructors.html">Преподаватели</a></li>
+                <li><a href="pricing.html">Цены</a></li>
+            </ul>
+
+            <a href="index.html" class="logo">
+                <img src="img/image 1 (2).png" alt="Логотип студии" class="logo-img" />
+            </a>
+
+            <ul class="nav-right">
+                <li><a href="reviews.html" class="active">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+
+            <div class="auth-buttons">
+                <a href="login.html" class="btn-login">Авторизация</a>
+                <a href="profile.html" class="btn-profile">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+    <main class="reviews-page">
+        <div class="container">
+
+            <div class="page-header">
+                <h1 class="page-title">Отзывы</h1>
+                <p class="page-subtitle">Нам важно ваше мнение. Читайте отзывы наших учеников и делитесь своим опытом.</p>
+            </div>
+
+            <!-- ===== СТАТИСТИКА ===== -->
+            <div class="reviews-stats">
+                <div class="stat-item">
+                    <span class="stat-number">4.9</span>
+                    <span class="stat-label">Средняя оценка</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Довольных клиентов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2000+</span>
+                    <span class="stat-label">Проведено занятий</span>
+                </div>
+            </div>
+
+            <!-- ===== СЕТКА ОТЗЫВОВ ===== -->
+            <div class="reviews-grid" id="reviewsGrid">
+                <!-- Карточки рендерятся через JS -->
+            </div>
+
+            <!-- ===== ФОРМА ДОБАВЛЕНИЯ ОТЗЫВА ===== -->
+            <div class="add-review">
+                <h2>Поделитесь своим опытом</h2>
+                <p class="add-review-subtitle">Ваш отзыв поможет другим людям сделать выбор и поможет нам стать лучше!</p>
+
+                <form id="reviewForm" action="api/add_review.php" method="POST">
+                    <div class="form-group">
+                        <label for="review_name">Ваше имя</label>
+                        <input type="text" id="review_name" name="name" placeholder="Как вас зовут?" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="review_direction">Направление</label>
+                        <select id="review_direction" name="direction" required>
+                            <option value="">Выберите направление</option>
+                            <option value="Йога">Йога</option>
+                            <option value="Пилатес">Пилатес</option>
+                            <option value="Стретчинг">Стретчинг</option>
+                            <option value="Индивидуальное">Индивидуальное</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="review_rating">Оценка</label>
+                        <div class="star-rating">
+                            <input type="radio" id="star5" name="rating" value="5" />
+                            <label for="star5" title="5 звезд">★</label>
+                            <input type="radio" id="star4" name="rating" value="4" />
+                            <label for="star4" title="4 звезды">★</label>
+                            <input type="radio" id="star3" name="rating" value="3" />
+                            <label for="star3" title="3 звезды">★</label>
+                            <input type="radio" id="star2" name="rating" value="2" />
+                            <label for="star2" title="2 звезды">★</label>
+                            <input type="radio" id="star1" name="rating" value="1" />
+                            <label for="star1" title="1 звезда">★</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="review_text">Ваш отзыв</label>
+                        <textarea id="review_text" name="comment" rows="4" placeholder="Расскажите о своем опыте посещения нашей студии..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Отправить отзыв</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/лого.png" alt="Логотип студии" class="footer-logo-img" />
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="instructors.html">Преподаватели</a></li>
+                    <li><a href="pricing.html">Цены</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>ул. Маврикия, д.1 кв.23</li>
+                    <li>+7 (999) 123-45-67</li>
+                    <li>info@yogastudio.ru</li>
+                </ul>
+            </div>
+        </div>
+        
+    </footer>
+
+    <script src="js/reviews.js"></script>
+</body>
+</html>

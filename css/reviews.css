@@ -1,0 +1,565 @@
+/* =============================================
+   css/reviews.css — страница "Отзывы"
+   ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FAF8F5;
+    color: #1E1E1E;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1236px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== ШАПКА ===== */
+.header-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px 0;
+}
+
+.header {
+    width: 100%;
+    max-width: 1236px;
+    height: 77px;
+    background: #E3D0BB;
+    border-radius: 50px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    gap: 0;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-left a {
+    text-decoration: none;
+    color: #1E1E1E;
+    transition: color 0.2s;
+    padding: 4px 0;
+}
+
+.nav-left a:hover,
+.nav-left a.active {
+    color: #AD7F5B;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    margin: 0 32px;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #1E1E1E;
+    transition: color 0.2s;
+    padding: 4px 0;
+}
+
+.nav-right a:hover,
+.nav-right a.active {
+    color: #AD7F5B;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+}
+
+.btn-login,
+.btn-profile {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 7px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.25s;
+    white-space: nowrap;
+}
+
+.btn-login {
+    background: rgba(255, 255, 255, 0.4);
+    color: #1E1E1E;
+    border: 1.5px solid #AD7F5B;
+    backdrop-filter: blur(4px);
+}
+
+.btn-login:hover {
+    background: #AD7F5B;
+    color: #fff;
+}
+
+.btn-profile {
+    background: #A1BE83;
+    color: #fff;
+    border: 1.5px solid #A1BE83;
+}
+
+.btn-profile:hover {
+    background: #8C6545;
+    border-color: #8C6545;
+}
+
+/* ===== СТРАНИЦА ОТЗЫВОВ ===== */
+.reviews-page {
+    padding: 40px 0 60px;
+    background: #FAF8F5;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 600;
+    color: #AD7F5B;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ===== СТАТИСТИКА ===== */
+.reviews-stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #2C3E2F;
+}
+
+.stat-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ===== СЕТКА ОТЗЫВОВ ===== */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.review-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.review-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.review-card .review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 4px;
+}
+
+.review-card .review-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #2C3E2F;
+}
+
+.review-card .review-date {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: #999;
+}
+
+.review-card .review-rating {
+    color: #F5A623;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+.review-card .review-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.review-card .review-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.review-card .review-direction {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: #AD7F5B;
+    background: rgba(173, 127, 91, 0.12);
+    padding: 2px 14px;
+    border-radius: 20px;
+}
+
+.review-card .review-instructor {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #777;
+}
+
+/* ===== ФОРМА ДОБАВЛЕНИЯ ОТЗЫВА ===== */
+.add-review {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 32px 36px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.add-review h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #2C3E2F;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.add-review-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #777;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.add-review .form-group {
+    margin-bottom: 16px;
+}
+
+.add-review label {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.add-review input,
+.add-review select,
+.add-review textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    padding: 10px 14px;
+    border: 1px solid #DCDCDC;
+    border-radius: 10px;
+    background: #FAF8F5;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+
+.add-review input:focus,
+.add-review select:focus,
+.add-review textarea:focus {
+    border-color: #AD7F5B;
+    outline: none;
+}
+
+.add-review textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ===== ЗВЁЗДНЫЙ РЕЙТИНГ ===== */
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    font-size: 32px;
+    color: #DCDCDC;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.star-rating input:checked ~ label {
+    color: #F5A623;
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #F5A623;
+}
+
+.btn-submit {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 40px;
+    background: #AD7F5B;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.btn-submit:hover {
+    background: #8C6545;
+}
+
+/* ===== ФУТЕР ===== */
+.footer {
+    background: #E3D0BB;
+    color: #1E1E1E;
+    padding: 40px 0 20px;
+}
+
+.footer-container {
+    max-width: 1236px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-logo {
+    flex: 0 0 auto;
+}
+
+.footer-logo-img {
+    height: 120px;
+    width: auto;
+    display: block;
+}
+
+.footer-col {
+    flex: 1 1 160px;
+}
+
+.footer-col h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #2C3E2F;
+    margin-bottom: 8px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #333333;
+}
+
+.footer-col ul li a {
+    color: #333333;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #AD7F5B;
+}
+
+.footer-bottom {
+    max-width: 1236px;
+    margin: 0 auto;
+    padding: 16px 24px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 1024px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-wrap: wrap;
+        height: auto;
+        min-height: 77px;
+        padding: 10px 16px;
+        gap: 8px 12px;
+        justify-content: center;
+    }
+    .nav-left,
+    .nav-right {
+        gap: 12px;
+        font-size: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo {
+        margin: 0 10px;
+    }
+    .logo-img {
+        height: 35px;
+    }
+    .auth-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .page-title {
+        font-size: 40px;
+    }
+    .reviews-stats {
+        gap: 30px;
+        flex-wrap: wrap;
+        padding: 16px;
+    }
+    .add-review {
+        padding: 24px 18px;
+    }
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-col {
+        width: 100%;
+    }
+    .footer-logo {
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 32px;
+    }
+    .nav-left a,
+    .nav-right a {
+        font-size: 14px;
+    }
+    .btn-login,
+    .btn-profile {
+        font-size: 13px;
+        padding: 5px 12px;
+    }
+    .container {
+        padding: 0 16px;
+    }
+    .logo-img {
+        height: 28px;
+    }
+    .logo {
+        margin: 0 8px;
+    }
+    .stat-number {
+        font-size: 28px;
+    }
+    .reviews-stats {
+        gap: 16px;
+    }
+    .star-rating label {
+        font-size: 28px;
+    }
+}
